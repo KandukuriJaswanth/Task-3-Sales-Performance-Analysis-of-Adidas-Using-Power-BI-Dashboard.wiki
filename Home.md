@@ -458,7 +458,6 @@ Business Stakeholders | Regional Business Heads, Merchandising, Finance, Marketi
 <h2><strong>15. Conclusion</strong></h2>
 <p>The <strong>Adidas Sales Performance Analysis</strong> Power BI project exemplifies the impact of centralized, visual-driven analytics on organizational performance. By integrating multiple datasets, employing scalable modeling, and delivering interactive insights, the initiative has enabled Adidas to optimize strategies, reduce costs, and identify growth opportunities. The ongoing roadmap for predictive analytics and AI integration positions the dashboard as a foundation for the next generation of business intelligence at Adidas.</p>
 <hr>
-<p><em>Word count estimate: ~2,900–3,100 words depending on formatting. You can adjust section lengths if you'd like an exact 3,000‑word version or include citations/text placeholders as needed.</em></p>
 
 </body>
 </html>
